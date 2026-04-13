@@ -1,0 +1,85 @@
+{
+  "usuarios": [
+    {
+      "id": "34e3",
+      "nome": "finn Mcmissil",
+      "renda": "30000",
+      "orcamentoDiario": 10004186000
+    }
+  ],
+  "transacoes": [
+    {
+      "id": "8ac3",
+      "nome": "restaurante",
+      "valor": 10000,
+      "tipo": "despesa",
+      "categoria": "alimentação",
+      "data": "2026-03-05",
+      "userId": "34e3"
+    },
+    {
+      "id": "e67e",
+      "nome": "trabalho ;P",
+      "valor": 50000,
+      "tipo": "receita",
+      "categoria": "segredo",
+      "data": "2026-03-09",
+      "userId": "34e3"
+    },
+    {
+      "id": "f5d1",
+      "nome": "carro importado",
+      "valor": 35000,
+      "tipo": "despesa",
+      "categoria": "vish",
+      "data": "2026-03-28",
+      "userId": "34e3"
+    },
+    {
+      "id": "e102",
+      "nome": "roupa de luxo",
+      "valor": 20000,
+      "tipo": "despesa",
+      "categoria": "vestimenta",
+      "data": "2026-04-02",
+      "userId": "34e3"
+    },
+    {
+      "id": "0ef5",
+      "nome": "loteria",
+      "valor": 100000000,
+      "tipo": "receita",
+      "categoria": "loteria",
+      "data": "2026-04-05",
+      "userId": "34e3"
+    },
+    {
+      "id": "0ab5",
+      "nome": "casa",
+      "valor": 800000,
+      "tipo": "despesa",
+      "categoria": "casa",
+      "data": "2026-05-02",
+      "userId": "34e3"
+    },
+    {
+      "id": "67cb",
+      "nome": "avião boing 373",
+      "valor": 95000000,
+      "tipo": "despesa",
+      "categoria": "veículo",
+      "data": "2026-05-08",
+      "userId": "34e3"
+    },
+    {
+      "id": "03b0",
+      "nome": "outra loteria",
+      "valor": 10000000000,
+      "tipo": "receita",
+      "categoria": "loteria 2",
+      "data": "2026-06-24",
+      "userId": "34e3"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
